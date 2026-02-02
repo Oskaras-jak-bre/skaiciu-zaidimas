@@ -1,0 +1,190 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2d1c5d;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+}
+#foto {
+  width: 550px;
+  height: 979px;
+}
+#foto-ir-info {
+  display: flex;
+  flex-direction: row;
+}
+
+#visa-info {
+  margin-top: 200px;
+}
+
+#spejimo-zodziai {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+#neatspejo {
+  display: flex;
+  align-items: center;
+  background-color: #aa020254;
+  display: none;
+}
+
+#deja {
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-bottom: 10px;
+}
+
+#spekite {
+  margin-top: 0px;
+  padding-top: 0px;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+#skaicius {
+  background-color: #170e31b8;
+  width: 375px;
+  height: 56px;
+  color: #d4d4d4;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0;
+}
+
+#iveskite-skaiciu {
+  width: 375px;
+  height: 20px;
+  color: #dedede;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+
+#mygtukas {
+  background-color: #eeee;
+  width: 256px;
+  height: 53px;
+  color: #c2c2c2;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 21px;
+  letter-spacing: 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+/* Užvedus pelę */
+#mygtukas:hover {
+  background-color: #dddddd71;
+}
+
+/* PASPAUDUS */
+#mygtukas:active {
+  transform: scale(0.97);
+  background-color: #cccccc;
+  box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Fokusas (klaviatūra) */
+#mygtukas:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(120, 80, 255, 0.6);
+}
+#atspejo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: none;
+}
+#atspejo-uzrasas {
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+#atspeti {
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+#zaisti-is-naujo {
+  width: 256px;
+  height: 53px;
+  color: #000000;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 21px;
+  letter-spacing: 0;
+}
+
+#didesnis-mazesnis {
+  color: #ffffff;
+  background-color: #d31e3e;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+#pavyko {
+  background-color: #9747ff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+@keyframes pageFeedback {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.page-feedback {
+  animation: pageFeedback 0.15s ease;
+}
